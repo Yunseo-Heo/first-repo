@@ -1,8 +1,8 @@
 letter="A"
 key=3
 
-number=ord(letter)      #A -> 65
-shifted=number + key        #65+3=68
-result=chr(shifted)     #68 -> D
+number=ord(letter) - 65     #Z->90-65=25
+shifted=(number+key)%26       #(25+3)%26=28%26=2
+result=chr(shifted+65)      #2+65=67->C
 
-print(letter, "->", result)
+print(letter,"->", result)
